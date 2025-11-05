@@ -1,6 +1,7 @@
 ### Adversary Simulation Scripts & Malware Samples
 
 To visit our customized [samples](https://drive.google.com/drive/folders/1HDaExcoIB06dOoILjG7tumZs3sjt3BxM?usp=drive_link)
+Password: `infected` for all malware samples.
 
 ---
 
