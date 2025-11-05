@@ -1,12 +1,12 @@
-# Adversary Simulation Scripts & Malware Samples
+### Adversary Simulation Scripts & Malware Samples
 
 To visit our customized [samples](https://drive.google.com/drive/folders/1HDaExcoIB06dOoILjG7tumZs3sjt3BxM?usp=drive_link)
 
 ---
 
-# How to Obtain GeoLite2 License and Virus Total API Key
+### How to Obtain GeoLite2 License and Virus Total API Key
 
-## Obtain GeoLite2 License
+#### Obtain GeoLite2 License
 
 1. **Visit MaxMind's Website** <br> Go to the [MaxMind GeoLite2 page](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data/) to start.
 
@@ -32,7 +32,7 @@ To visit our customized [samples](https://drive.google.com/drive/folders/1HDaExc
 
    <img src="https://github.com/user-attachments/assets/df01ec7d-dd08-45cc-b322-c8ba0c1be6dd" width="600">
 
-## Obtain VirusTotal API Key
+#### Obtain VirusTotal API Key
 
 1. **Sign-In to Virus Total Website** <br> Go to the [Virus Total Website](https://www.virustotal.com/gui/sign-in) and choose sign-in.
 
