@@ -2,7 +2,7 @@
 
 To visit our customized [samples](https://drive.google.com/drive/folders/1HDaExcoIB06dOoILjG7tumZs3sjt3BxM?usp=drive_link).
 <br>
-Holmes Vision Technical Specs: [PDF Document](https://drive.google.com/file/d/1XjSOhZfctHjNNRHq2ID-gW9gJah-3slK/view?usp=drive_link)
+Holmes Vision Technical Specs: [PDF Document](https://drive.google.com/file/d/1XjSOhZfctHjNNRHq2ID-gW9gJah-3slK/view?usp=drive_link).<br>
 Password: `infected` for all malware samples.
 
 ---
